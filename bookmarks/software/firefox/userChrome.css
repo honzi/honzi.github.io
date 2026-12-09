@@ -1,3 +1,6 @@
+*{
+    border-radius: 0 !important;
+}
 #blockedPopupsSeparator,
 #context-add-engine,
 #context-bookmarklink,
@@ -91,6 +94,6 @@
 #toolbar-context-selectAllTabs,
 #toolbar-context-toggle-vertical-tabs,
 .tabbrowser-tab .tab-close-button,
-menuseparator {
+menuseparator{
     display: none !important;
 }
